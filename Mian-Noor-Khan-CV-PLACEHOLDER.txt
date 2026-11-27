@@ -1,0 +1,19 @@
+MIAN NOOR KHAN
+CV PLACEHOLDER — NOT A COMPLETED CV
+
+This file is intentionally provided as a replacement-ready placeholder because no CV PDF was included in the project.
+
+Before submitting or deploying the final portfolio:
+1. Replace this file with a real CV PDF named Mian-Noor-Khan-CV.pdf.
+2. Update the Download CV link in mianportfolio.html to the PDF path.
+3. Confirm that the PDF opens in the browser and downloads correctly.
+4. Add only verified contact details, education dates, grades, experience, certifications, and achievements to the CV.
+
+Verified information currently available for the CV:
+- Name: Mian Noor Khan
+- Education: BS Information Technology, University of Sindh, Jamshoro
+- Academic progress: Third-year undergraduate
+- GitHub: https://github.com/miansahib407-stack
+- LinkedIn: https://www.linkedin.com/in/mian-noor-78630b415/
+
+No email address, phone number, graduation date, CGPA, employment history, certification record, or award record has been invented in this placeholder.
